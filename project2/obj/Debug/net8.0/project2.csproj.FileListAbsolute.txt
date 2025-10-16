@@ -1,0 +1,14 @@
+/Users/johnathangreen/Data Comm/Projects /project2/bin/Debug/net8.0/project2
+/Users/johnathangreen/Data Comm/Projects /project2/bin/Debug/net8.0/project2.deps.json
+/Users/johnathangreen/Data Comm/Projects /project2/bin/Debug/net8.0/project2.runtimeconfig.json
+/Users/johnathangreen/Data Comm/Projects /project2/bin/Debug/net8.0/project2.dll
+/Users/johnathangreen/Data Comm/Projects /project2/bin/Debug/net8.0/project2.pdb
+/Users/johnathangreen/Data Comm/Projects /project2/obj/Debug/net8.0/project2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/johnathangreen/Data Comm/Projects /project2/obj/Debug/net8.0/project2.AssemblyInfoInputs.cache
+/Users/johnathangreen/Data Comm/Projects /project2/obj/Debug/net8.0/project2.AssemblyInfo.cs
+/Users/johnathangreen/Data Comm/Projects /project2/obj/Debug/net8.0/project2.csproj.CoreCompileInputs.cache
+/Users/johnathangreen/Data Comm/Projects /project2/obj/Debug/net8.0/project2.dll
+/Users/johnathangreen/Data Comm/Projects /project2/obj/Debug/net8.0/refint/project2.dll
+/Users/johnathangreen/Data Comm/Projects /project2/obj/Debug/net8.0/project2.pdb
+/Users/johnathangreen/Data Comm/Projects /project2/obj/Debug/net8.0/project2.genruntimeconfig.cache
+/Users/johnathangreen/Data Comm/Projects /project2/obj/Debug/net8.0/ref/project2.dll
